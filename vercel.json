@@ -2,7 +2,19 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "safarharamainride.com.grok.me" }],
+      "has": [{ "type": "host", "value": "www.safarharamainride.com" }],
+      "destination": "https://safarharamainride.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "haramainride.grok.me" }],
+      "destination": "https://safarharamainride.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "safarharamainride.grok.me" }],
       "destination": "https://safarharamainride.com/:path*",
       "permanent": true
     }

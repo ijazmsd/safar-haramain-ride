@@ -1,4 +1,8 @@
-# Once the custom domain safarharamainride.com is connected,
-# configure a 301 redirect from the previous temporary host to the new domain.
-# Example for Netlify / similar hosts:
-# https://safarharamainride.com.grok.me/*  https://safarharamainride.com/:splat  301
+# Force www to root and HTTPS (host platforms apply these as 301)
+https://www.safarharamainride.com/*   https://safarharamainride.com/:splat   301!
+http://safarharamainride.com/*         https://safarharamainride.com/:splat   301!
+http://www.safarharamainride.com/*     https://safarharamainride.com/:splat   301!
+
+# Old Grok host → custom domain once safarharamainride.com is connected
+https://haramainride.grok.me/*         https://safarharamainride.com/:splat   301!
+https://safarharamainride.grok.me/*    https://safarharamainride.com/:splat   301!

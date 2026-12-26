@@ -95,6 +95,10 @@ Change them there to update the whole site.
 - WhatsApp: https://wa.me/966500673603
 - tel: link: tel:+966500673603
 
-Previous temporary host (safarharamainride.com.grok.me) is kept. Once the custom domain is connected, configure a 301 redirect (see `public/_redirects` and `vercel.json`).
+Canonical domain: https://safarharamainride.com
+New Grok host (single label, valid SSL): https://safarharamainride.grok.me
+Old host to 301: https://haramainride.grok.me
+Do not use safarharamainride.com.grok.me — the *.grok.me certificate only covers one label, so that URL fails with ERR_SSL_VERSION_OR_CIPHER_MISMATCH.
+Redirects are in public/_redirects and vercel.json.
 
 Email is a clearly marked placeholder until a real address is provided.
