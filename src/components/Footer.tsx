@@ -1,5 +1,5 @@
 import type { Language } from '../App'
-import { buildWhatsAppUrl, getWhatsAppNumber } from '../lib/whatsapp'
+import { buildWhatsAppUrl } from '../lib/whatsapp'
 import { SITE, getBrandName } from '../config/site'
 
 interface Props {
@@ -7,7 +7,6 @@ interface Props {
 }
 
 export default function Footer({ language }: Props) {
-  const number = getWhatsAppNumber()
   const brand = getBrandName(language)
   const whatsappHref = buildWhatsAppUrl(
     language === 'ar'
