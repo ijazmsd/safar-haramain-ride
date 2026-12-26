@@ -95,6 +95,6 @@ Change them there to update the whole site.
 - WhatsApp: https://wa.me/966500673603
 - tel: link: tel:+966500673603
 
-Previous temporary host (haramainride.grok.me) is kept. Once the custom domain is connected, configure a 301 redirect (see `public/_redirects` and `vercel.json`).
+Previous temporary host (safarharamainride.com.grok.me) is kept. Once the custom domain is connected, configure a 301 redirect (see `public/_redirects` and `vercel.json`).
 
 Email is a clearly marked placeholder until a real address is provided.

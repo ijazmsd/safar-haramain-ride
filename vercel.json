@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "haramainride.grok.me" }],
+      "has": [{ "type": "host", "value": "safarharamainride.com.grok.me" }],
       "destination": "https://safarharamainride.com/:path*",
       "permanent": true
     }

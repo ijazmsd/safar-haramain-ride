@@ -22,11 +22,11 @@ export const SITE = {
   taglineUr: 'آپ کا سفر، ہماری ذمہ داری۔',
   taglineId: 'Perjalanan Anda, Tanggung Jawab Kami.',
 
-  /** Production domain (no trailing slash) */
+  /** Production domain (no trailing slash) – use once custom domain is connected */
   domain: 'https://safarharamainride.com',
 
-  /** Previous temporary host – keep until custom domain is fully connected, then 301 redirect */
-  previousHost: 'https://haramainride.grok.me',
+  /** Current published preview host (Grok) – kept until custom domain is fully connected */
+  previousHost: 'https://safarharamainride.com.grok.me',
 
   /**
    * Display format for phone numbers shown on the site.
